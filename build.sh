@@ -1,1 +1,0 @@
-python3 -m PyInstaller src/main.py src/bynary_ide/*.py --onefile
