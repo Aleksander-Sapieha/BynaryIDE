@@ -1,4 +1,4 @@
-# Bynary IDE 0.3.0
+# Bynary IDE 1.0.0
 
 A graphical binary editor and decoder for Bynary, built with Python and Tkinter.
 
