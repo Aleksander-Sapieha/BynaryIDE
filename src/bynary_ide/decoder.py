@@ -1,5 +1,5 @@
 from dataclasses import dataclass
-from .language import decode
+from bynary_ide.language import decode
 
 @dataclass
 class Block:

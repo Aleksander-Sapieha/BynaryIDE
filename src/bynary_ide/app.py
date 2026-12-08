@@ -4,8 +4,8 @@ from pathlib import Path
 import subprocess
 
 from . import __version__
-from .language import INSTRUCTIONS, OPCODES, encode
-from .decoder import analyze, split_blocks, format_ascii
+from bynary_ide.language import INSTRUCTIONS, OPCODES, encode
+from bynary_ide.decoder import analyze, split_blocks, format_ascii
 
 BG = "#20242b"
 PANEL = "#292f38"

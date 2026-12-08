@@ -1,2 +1,5 @@
 test.tbin
 test.tbinc
+main.spec
+/dist/
+/build/
